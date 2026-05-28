@@ -70,11 +70,11 @@ useEffect(() => {
   <>
     <div className='bgcontainer'>
       <div className='Novbar'>
-        <h1 className='mainheading'>TODO APP</h1>
+        <h1 className='mainheading'>Todo App</h1>
       </div>
       <div className="inputcontainer">
         <div className='container'>
-          <h1>To Do App</h1>
+          <h1>Add Task</h1>
         
           <div className="input-box w-100">
             <input type='text' id='ElementInput' value={task} onChange={inputclear}></input>
